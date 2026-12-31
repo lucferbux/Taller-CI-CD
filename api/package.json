@@ -75,7 +75,7 @@
     "jsdoc": "^4.0.2",
     "mocha": "^10.2.0",
     "nodemon": "^2.0.9",
-    "source-map-loader": "^0.2.4",
+    "source-map-loader": "^5.0.0",
     "supertest": "^6.3.3",
     "swagger-jsdoc": "^6.2.8",
     "swagger-ui-express": "^4.1.2",
