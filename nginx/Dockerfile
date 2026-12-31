@@ -1,4 +1,4 @@
-FROM node:18-alpine3.17 AS builder
+FROM node:21-alpine3.17 AS builder
 WORKDIR /usr/src/app
 ENV VITE_SENTRY_API https://5bb4e6d8480b4bda905a5715821206bb@o1177838.ingest.sentry.io/6288957
 COPY ui/package*.json ./
@@ -8,7 +8,7 @@ COPY ./ui/ .
 RUN npm run build
 
 
-FROM nginx:1.21.6-alpine AS runtime
+FROM nginx:1.31.0-alpine AS runtime
 ENV NGINX_PORT 80
 ENV NGINX_HTTPS_PORT 443
 ENV FORCE_HTTPS 'false'

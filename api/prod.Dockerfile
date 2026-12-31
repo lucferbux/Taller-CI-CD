@@ -1,4 +1,4 @@
-FROM node:18-alpine3.17 AS builder
+FROM node:21-alpine3.17 AS builder
 WORKDIR /usr/src/app 
 COPY package*.json ./
 ADD package.json /usr/src/app/package.json
@@ -7,7 +7,7 @@ COPY . .
 RUN npm run build
 
 
-FROM node:18-alpine3.17 as runtime
+FROM node:21-alpine3.17 as runtime
 WORKDIR /usr/src/app 
 COPY package*.json ./
 ADD package.json /usr/src/app/package.json
